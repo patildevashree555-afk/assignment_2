@@ -1,0 +1,73 @@
+============================================================
+PRACTICAL 2: DATA TYPES, OPERATORS AND MUTABILITY
+============================================================
+
+1. PYTHON DATA TYPES
+Integer: 25 | Type: int
+Float: 12.5 | Type: float
+Complex: (3+4j) | Type: complex
+String: 'Python Programming' | Type: str
+Boolean: True | Type: bool
+List: [10, 20, 30] | Type: list
+Tuple: (10, 20, 30) | Type: tuple
+Set: {10, 20, 30} | Type: set
+Dictionary: {'name': 'Aarav', 'age': 20} | Type: dict
+NoneType: None | Type: NoneType
+
+2. PYTHON OPERATORS
+
+Arithmetic Operators
+Addition (+): 19
+Subtraction (-): 11
+Multiplication (*): 60
+Division (/): 3.75
+Floor Division (//): 3
+Modulus (%): 3
+Exponent (**): 50625
+
+Comparison Operators
+Equal to (==): False
+Not equal to (!=): True
+Greater than (>): True
+Less than (<): False
+Greater than or equal to (>=): True
+Less than or equal to (<=): False
+
+Logical Operators
+AND: False
+OR: True
+NOT: False
+
+Assignment Operators
+After += 5: 15
+After -= 3: 12
+After *= 2: 24
+After //= 4: 6
+
+Membership Operators
+'apple' in fruits: True
+'orange' not in fruits: True
+
+Identity Operators
+first_list is second_list: True
+first_list is third_list: False
+first_list == third_list: True
+
+3. MUTABILITY
+Original list: [10, 20, 30]
+Modified list: [100, 20, 30, 40]
+
+Original tuple: (10, 20, 30)
+Tuple modification error: 'tuple' object does not support item assignment
+
+Original string: Python
+String modification error: 'str' object does not support item assignment
+
+Original dictionary: {'name': 'Aarav', 'course': 'BCA'}
+Modified dictionary: {'name': 'Aarav', 'course': 'BSc IT', 'city': 'Panvel'}
+
+Conclusion:
+Python supports different built-in data types and operators.
+Lists and dictionaries are mutable, while tuples and strings are immutable.
+
+Practical 2 completed successfully.
